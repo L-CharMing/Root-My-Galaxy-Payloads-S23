@@ -170,7 +170,7 @@
       "kernelVersions": ["5.15.189"],
       "exploit": {
         "url": "https://raw.githubusercontent.com/L-CharMing/Root-My-Galaxy-Payloads-S23/main/artifacts/dm1q-S9110ZCS8FZG1/cve-2026-43499-app.so",
-        "size": 137728
+        "size": 89128
       },
       "kernelsu": {
         "url": "https://raw.githubusercontent.com/L-CharMing/Root-My-Galaxy-Payloads-S23/main/kernelsu/ksud-dm3q-S9180ZHS8FZF5-kdp",
